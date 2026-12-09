@@ -171,7 +171,7 @@ http://stream.mcquack.net/155/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Точка отрыва
 http://217.113.25.19:6333/play/a01w/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",АВТО 24
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv2
+http://62.89.17.130:4451/play/a00r/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Кухня ТВ
 http://stream.mcquack.net/179/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/world-fashion-channel.png" tvg-id="world-fashion-channel" group-title="Развлекательные",WF мода HD
@@ -287,9 +287,9 @@ http://tv.ttk.mx:9084
 #EXTINF:-1 group-title="Кино",.Sci-Fi
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1 tvg-id="sony-scifi" tvg-logo="https://epg.iptvx.one/picons/sony-scifi.png" group-title="Кино",.Sci-Fi HD
-http://stream.mcquack.net/180/index.m3u8
+https://tinyurl.com/4tfv9tup/20020/index.m3u8
 #EXTINF:-1 group-title="Кино",.Black
-http://176.113.48.221:8986/103
+http://176.113.48.221:8986/123
 #EXTINF:-1 group-title="Кино",.Red
 http://176.113.48.221:8986/111
 #EXTINF:-1 group-title="Кино",Start Air HD

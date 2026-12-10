@@ -2,7 +2,7 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz, https://iptvx.one/EPG_NOARCH"
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/pervy.png" tvg-id="pervy" group-title="Основные", Первый FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge02r.mediavitrina.ru/hls-livef6/1tv/index.m3u8?token=v2.j8szeGJFwW7vZ1aBsivGHck-obNRbT1YFkraEVHonyg.AawYCmNPlGOMt9VW2U4jm6B9euEv_5KtQrQRpkoXlCc.1796915973.6da900e25fce4a5b190e6f97ec19d438
+https://edge02p.mediavitrina.ru/hls-livef5/1tv/index.m3u8?p=1793624947&np=1793624947&token=v2._hGcFxD7N6A2XNyiRK558qqOOyNIWofUuA7SgjHN_2Q.vu56gw4LkbzrL8JQHLAZXevNtjZa0bRLrTeODHO166Y.1797529085.a45d319eb2c60534484657c74c0000cd
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/pervy.png" tvg-id="pervy" group-title="Основные", Первый HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=S18LD_G9b2BgxLMuDWfQPQ&e=2072222109&scheme=https
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/1.png" tvg-id="pervy" group-title="Основные", Первый
@@ -32,7 +32,7 @@ https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/rentv.png" tvg-id="rentv" group-title="Основные", Рен ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge07d.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?token=v2.WFGGkQGIb7-87AHHXzeRcWis8aObLDdMp2uVHZia2vc.gqrzflLAVboS9XwLIhYCCmMYDkWXVdUqPRoF7s7yQqM.1796916079.b24896872bc2bbb05416b68d3eade311
+https://edge06d.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?p=1793624945&np=1793624945&token=v2.UellI-1jHZ4P0AwzI3pzGPvmAvlpVejYPTRFHrmAMd8.-8dkegCQo0EuAHapRn7wN5YyuzJXKtMAfxsFAOklMks.1797529202.64efd98f2f0bf8fcdaabac3e65f39b45
 #EXTINF:-1 tvg-id="rentv" tvg-logo="http://epg.propg.net/img/channel_icons/14.png" group-title="Основные", Рен ТВ
 http://31.131.141.195:8000/play/2010/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tnt.png" tvg-id="tnt" group-title="Основные", THT HD
@@ -42,7 +42,7 @@ http://176.118.197.101/THT/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/sts.png" tvg-id="sts" group-title="Основные", СТС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge01r.mediavitrina.ru/hls-livef6/ctc/index.m3u8?p=1794541010&np=1794541010&token=v2.Fqszs9P-V3szHp7t-WXQZEkpSgYQaaqkPQl6fUAXAyU.5Mvhk8Jt_6lIHR98h6CW5G3Jy5FzaOfQMRKS67OqnCw.1796916164.304c30aee08ffb2fea30f3e8c3e75d08
+https://edge01p.mediavitrina.ru/hls-livef6/ctc/index.m3u8?p=1794541010&np=1794541010&token=v2.esMSvWedv4z0l8UxMF-oTgmZpTGCfHHic3qaiGAJzRA.a2VBD1gL4MINVB_NTIU4ziMgkQniY1PleqWDoWGGklw.1797530982.9f79f9171ccc24faa11adfea12bb31c4
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/12.png" tvg-id="sts" group-title="Основные", СТС
 http://31.131.141.195:8000/play/2030/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" tvg-id="tv3-ru" group-title="Основные",ТВ3 HD
@@ -60,14 +60,14 @@ https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=yg
 https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/domashny.png" tvg-id="domashny" group-title="Основные",Домашний HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge01d.mediavitrina.ru/hls-livef5/ctc-dom/index.m3u8?p=1793624948&np=1793624948&token=v2.ReanPIyCbp8fpsgyr34w2ifnM59pAzQ87B3WKo6d6cg.THsJnJ-HY7NHavOTMgDOyLHqmjkW8cpUdQjy0ZqM9K8.1796916465.8f9b2ee38eb53c9468a8e2eb97a917a7
+https://edge07d.mediavitrina.ru/hls-livef6/ctc-dom/index.m3u8?p=1794541011&np=1794541011&token=v2.bo-mlK8wgppV-vV4WYWhbDDhzft26mj-uUB2_Kx9FHM.RFDC94XoMbg6zExdMH4LSfguIeZY7w05kIxU_CiZXmc.1797531218.7df3eabe940299a2708acd6bf726825a
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/domashny.png" tvg-id="domashny" group-title="Основные",Домашний
 http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/yu.png" tvg-id="yu" group-title="Основные",Ю
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=x45t0M4xuuiCNqRQBW70Jg&e=2069285051&scheme=https
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/10.png" tvg-id="tvcentr" group-title="Основные",  ТВЦ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge04p.mediavitrina.ru/hls-livef5/tvc/index.m3u8?token=v2.jOE0yU1Sk19Mq1ci3TP0WwFkymQSVKeqWt0t_Yfj1Ek.mlvH9J-XB6pCe0VyQbcTphbYkKZrxJRpiquN_c3HNs0.1796916262.3a30cb3f2222023aaad7195b5789718d
+https://edge02d.mediavitrina.ru/hls-livef6/tvc/index.m3u8?p=1794541013&np=1794541013&token=v2.rplbCsKbP3uYXaenYTNkIEUdvWaxXvQQeIaVC2MBr3U.13BqstcAbci5KPjnKkFE7WDipZu-gqsQhfqFTFIwKKA.1797531135.81256ee2a6346ee4a462bcf7cf695d99
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/10.png" tvg-id="tvcentr" group-title="Основные",  ТВЦ
 http://31.131.141.195:8000/play/1100/index.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Основные",Россия K
@@ -76,7 +76,7 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 http://31.131.141.195:8000/play/1050/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/piaty-int.png" tvg-id="5kanal-ru" group-title="Основные",Пятый канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge03p.mediavitrina.ru/hls-livef7/5tv/index.m3u8?token=v2.bVLDGra5EI6ltWijs0jR-NZxYF5roab24cbf0cSXxDM.CKaJcwV27XbXmpt_FNNI8PdI12U82jHvNl7OFa9p4gY.1796916351.61e64a77e49dc1ae08fdf7143298c08a
+https://edge01p.mediavitrina.ru/hls-livef7/5tv/index.m3u8?p=1796786764&np=1796786764&token=v2.ka2Df7Ue7TTVf99hm_jv_ByaKDnNSMKgsaWg841A4bk.VwBF9_milEJQZlONd5FSVGwzvfBtMJJS6RmCK4o_6aw.1797531307.52498989853311148c8e6d6f83312dc6
 #EXTINF:-1 group-title="Основные",8 канал
 https://flussonic.mkpnet.ru/tv-a308d006109b1c1f/video.m3u8
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/906.png" group-title="Основные",ОТР

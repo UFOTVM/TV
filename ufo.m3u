@@ -125,8 +125,7 @@ https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=IB
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/russky-ekstrim.png" tvg-id="russky-ekstrim" group-title="Развлекательные",Русский экстрим
 http://tv.ttk.mx:9095
-#EXTINF:-1 group-title="Развлекательные",Ultra 4K Extreme
-http://46.53.200.153:7777/play/test_krask1/index.m3u8
+
 #EXTINF:-1 tvg-id="kvn-tv" tvg-logo="https://epg.iptvx.one/picons/kvn-tv.png" group-title="Развлекательные",КВН ТВ
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="gags-network" tvg-logo="https://epg.iptvx.one/picons/gags-network.png" group-title="Развлекательные",Gagsnetwork
@@ -139,12 +138,12 @@ http://176.118.197.101/Retro/index.m3u8
 http://176.113.48.221:8986/62
 #EXTINF:-1 group-title="Развлекательные",Вопросы и ответы
 #EXTVLCOPT:http-user-agent=TiviMate
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
+http://tv.ttk.mx:9038
 #EXTINF:-1 group-title="Развлекательные",Время
 http://195.64.140.147:10166/166
 #EXTINF:-1 tvg-id="drive" tvg-logo="https://epg.iptvx.one/picons/drive.png" group-title="Развлекательные",Драйв
 #EXTVLCOPT:http-user-agent=TiviMate
-http://stream8.cinerama.uz/1421/mono.m3u8
+http://185.46.16.239:8000/Drayv
 #EXTINF:-1 tvg-id="moto-drive" tvg-logo="https://epg.iptvx.one/picons/moto-drive.png" group-title="Развлекательные",Мото Драйв
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Диалоги о Рыбалке
@@ -155,21 +154,21 @@ http://185.57.68.33/40/mpegts
 https://tinyurl.com/teh55yef/7141/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Здоровое ТВ
 #EXTVLCOPT:http-user-agent=TiviMate
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
+http://tv.ttk.mx:9036
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/mir-uvlecheniy.png" tvg-id="mir-uvlecheniy" group-title="Развлекательные",Кто Куда
 https://tinyurl.com/4tfv9tup/2112/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Наша Тема
 http://live-3.otcnet.ru/nashatema/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Оружие
-https://fs.uplink.kz/oruzhie/mono.m3u8?token=onlinetv2
+http://194.158.222.36:6093/
 #EXTINF:-1 group-title="Развлекательные",Мужской
 https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Поехали!
 https://fs.uplink.kz/poehali/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Развлекательные",Рыбалка и охота
-http://stream.mcquack.net/155/index.m3u8
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Точка отрыва
-http://217.113.25.19:6333/play/a01w/index.m3u8
+http://62.89.17.130:4451/play/a00l/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",АВТО 24
 http://62.89.17.130:4451/play/a00r/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Кухня ТВ
@@ -303,7 +302,7 @@ http://217.113.25.19:6333/play/a012/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kinopremiera.png" tvg-id="kinopremiera-hd" group-title="Кино", Кинопремьера
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kinosemia.png" tvg-id="kinosemiya" group-title="Кино",Киносемья
-https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv2
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kinomiks.png" tvg-id="kinomiks" group-title="Кино",Киномикс
 http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kinoxit.png" tvg-id="kinoxit" group-title="Кино", Кинохит HD
@@ -316,7 +315,7 @@ http://91.205.196.7:8000/play/a02n
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kinokomedia.png" tvg-id="kinokomedia" group-title="Кино", Кинокомедия
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 tvg-id="kinouzhas" tvg-logo="https://epg.iptvx.one/picons/kinouzhas.png" group-title="Кино",Киноужас HD
-http://stream.mcquack.net/278/index.m3u8
+http://tv.ttk.mx:9193
 #EXTINF:-1 tvg-id="kinouzhas" tvg-logo="https://epg.iptvx.one/picons/kinouzhas.png" group-title="Кино",Киноужас
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/nashe-novoe-kino.png" tvg-id="nashe-novoe-kino" group-title="Кино", Наше новое кино
@@ -365,8 +364,6 @@ http://176.118.197.101/LubimoeKino/index.m3u8
 http://176.118.197.101/MirSeriala/index.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://epg.iptvx.one/picons/ntv-xit.png" group-title="Кино",НТВ Хит
 http://tv.ttk.mx:9173
-#EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://epg.iptvx.one/picons/mosfilm.png" group-title="Кино",Мосфильм. Золотая коллекция HD
-http://stream.mcquack.net/369/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
 http://tv.ttk.mx:9169
 #EXTINF:-1 tvg-id="sovkino" tvg-logo="https://epg.iptvx.one/picons/sovkino.png" group-title="Кино",Советское Кино
@@ -524,7 +521,7 @@ http://tv.ttk.mx:9063
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://epg.iptvx.one/picons/2na2.png" group-title="Детские",2x2 HD
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=csWYUddw7ZPKX2UHThswTg&e=2073777408&scheme=https
 #EXTINF:-1 tvg-id="2x2" group-title="Детские",2x2
-http://176.118.197.101/2x2/index.m3u8
+https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 #EXTINF:-1 group-title="Детские",Детский
 http://185.46.16.239:8000/Detskiy
 #EXTINF:-1 group-title="Детские",Cartoon Network
@@ -593,6 +590,8 @@ https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fB
 https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=eyWUEumrlwhGIkabFi6A2Q&e=2092566529&scheme=https
 #EXTINF:-1 tvg-logo="https://kinowalk.hopto.org/static-content/logo/362?unique=2026-10-10+09%3A24%3A08.667207&access_token=975d1554-c87e-42f0-94dd-20a5867139f1" tvg-id="no_epg_mult" group-title="Детские", Cartoons VHS-ка
 http://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qZJGKb4/image-15.png" tvg-id="no_epg_mult" group-title="Детские",СССР Мульты
+https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.ts.m3u8
 
 
 
@@ -844,7 +843,7 @@ https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-detskoe" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png" group-title="СМОТРИМ +",Смотрим 100% Детское HD
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_mult" group-title="СМОТРИМ +" tvg-logo="https://light.tvp.pp.ru/picons/082a8fde4f8602f51c96f92ef066399788e4f7a1402fe879b4d0a6ee931832da.png", ФАНТАСТИКА HD
+#EXTINF:-1 tvg-id="no_epg_cinema" group-title="СМОТРИМ +" tvg-logo="https://light.tvp.pp.ru/picons/082a8fde4f8602f51c96f92ef066399788e4f7a1402fe879b4d0a6ee931832da.png", ФАНТАСТИКА HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3914.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="СМОТРИМ +" tvg-logo="https://light.tvp.pp.ru/picons/4fab7cdee25052675035e1f7d6c265260536bfa18b2d3ee055508e88783602fc.png", IPTVPLAY ВЕДЬМАК
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3919.m3u8
@@ -857,7 +856,7 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 #EXTINF:-1 tvg-id="no_epg_music" group-title="СМОТРИМ +" tvg-logo="https://light.tvp.pp.ru/picons/92e4429de7e67346abb3d6ff8d815dc8abe1a543fca1536f1ec4e0199b8f282c.png", IPTVPLAY ПАМЯТЬ HD
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3915.m3u8
 #EXTINF:-1 tvg-id="cityedem-kinomist" group-title="СМОТРИМ +"  tvg-logo="https://epg.iptvx.one/picons/cityedem-kinomist.png", Киномистика
-https://autopilot.catcast.tv/content/40783/index.m3u8?password=promolive
+https://cityeden.catcast.tv/content/40783/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="СМОТРИМ +" tvg-logo="https://www.cityeden.info/_bl/23/76607580.png", КиноФантастика
 https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" group-title="СМОТРИМ +" tvg-logo="https://can-live.com/pictures/city_eden_kinokomediya_1780314811.png", КиноКомедия

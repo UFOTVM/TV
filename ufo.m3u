@@ -140,7 +140,7 @@ http://line.krishkaz.com:80/peterwanke/5F92DC/1478501
 #EXTVLCOPT:http-user-agent=TiviMate
 http://tv.ttk.mx:9038
 #EXTINF:-1 group-title="Развлекательные",Время
-http://195.64.140.147:10166/166
+http://line.krishkaz.com:80/peterwanke/5F92DC/295393
 #EXTINF:-1 tvg-id="drive" tvg-logo="https://epg.iptvx.one/picons/drive.png" group-title="Развлекательные",Драйв
 #EXTVLCOPT:http-user-agent=TiviMate
 http://185.46.16.239:8000/Drayv
@@ -260,7 +260,7 @@ http://91.205.196.7:8000/play/a02j
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv1000-action.png" tvg-id="tv1000-action" group-title="Кино",TV1000 action HD
 #EXTVLCOPT:http-user-agent=TiviMate
-https://stream2.cinerama.uz/1225/tracks-v1a1/mono.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/98682
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv1000-action.png" tvg-id="tv1000-action" group-title="Кино",TV1000 action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv1000-russkoe-kino.png" tvg-id="tv1000-russkoe-kino" group-title="Кино",TV1000 русское HD
@@ -361,7 +361,7 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="lubimoe-kino" tvg-logo="https://epg.iptvx.one/picons/lubimoe-kino.png" group-title="Кино",Любимое кино
 http://176.118.197.101/LubimoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир Сериала
-http://176.118.197.101/MirSeriala/index.m3u8
+http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://epg.iptvx.one/picons/ntv-xit.png" group-title="Кино",НТВ Хит
 http://tv.ttk.mx:9173
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
@@ -599,7 +599,7 @@ https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/1hd-music.png" tvg-id="1hd" group-title="Музыкальные",1HD Music
-http://176.118.197.101/1HD/index.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478551
 #EXTINF:-1 tvg-logo="http://epg.one/img2/88047.png" tvg-id="no_epg_music" group-title="Музыкальные",Deluxe Dance
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one./picons/deluxe-music-de.png" tvg-id="deluxe-music-de" group-title="Музыкальные",Deluxe Music
@@ -620,7 +620,7 @@ https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
 #EXTINF:-1 tvg-id="bridge-hd" tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png" group-title="Музыкальные",Bridge Deluxe HD
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-dance" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-dance.png" group-title="Музыкальные",Bridge TV Hits
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478556
 #EXTINF:-1 tvg-id="muztv" tvg-logo="https://epg.iptvx.one/picons/muztv.png" group-title="Музыкальные",Муз ТВ HD
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=JTAW4J-xV9JKMAUbJmgmIQ&e=2068506966&scheme=https
 #EXTINF:-1 tvg-id="ru-tv" tvg-logo="https://epg.iptvx.one/picons/ru-tv.png" group-title="Музыкальные",RU.TV HD
@@ -635,7 +635,7 @@ https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=6Q
 https://flussonic.mkpnet.ru/tv-181e3f7698288892/video.m3u8
 #EXTINF:-1 group-title="Музыкальные",Музыка Первого
 #EXTVLCOPT:http-user-agent=TiviMate
-https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/98668
 #EXTINF:-1 group-title="Музыкальные",MCM Top
 http://212.15.51.20:8000/play/a05c/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/city-tv-bg.png" tvg-id="city-tv-bg" group-title="Музыкальные",City TV

@@ -225,7 +225,7 @@ https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
 #EXTINF:-1 group-title="Спорт" tvg-id="nhl-network-us" tvg-logo="https://epg.iptvx.one/picons/nhl-network-us.png",NHL Network
 https://bl.rutube.ru/livestream/7a485ef5da9fe50ba939f36ca3e6ed96/index.m3u8?s=kzFd14_NM5e7oc008gaZnQ&e=2073777469&scheme=https
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/match-arena.png" tvg-id="match-arena" group-title="Спорт",Матч! Арена
-http://185.46.16.239:8000/Match_Arena
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/extreme-sports.png" tvg-id="extreme-sports" group-title="Спорт",Extreme Sports
 http://176.113.48.221:8986/27
 #EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="http://msx.nnmtv.pw/msx/img/iptv.png" group-title="Спорт",Овертайм ТВ
@@ -363,7 +363,7 @@ http://176.118.197.101/LubimoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Мир Сериала
 http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://epg.iptvx.one/picons/ntv-xit.png" group-title="Кино",НТВ Хит
-http://tv.ttk.mx:9173
+http://178.134.1.158:8081/ntvhit/video.m3u8?token=test
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
 http://tv.ttk.mx:9169
 #EXTINF:-1 tvg-id="sovkino" tvg-logo="https://epg.iptvx.one/picons/sovkino.png" group-title="Кино",Советское Кино
@@ -499,12 +499,14 @@ http://212.70.131.37:8000/play/a06f
 https://tinyurl.com/4tfv9tup/2054/index.m3u8
 
 #EXTINF:-1 tvg-id="prikluchenia-hd" tvg-logo="https://epg.iptvx.one/picons/prikluchenia-hd.png" group-title="Познавательные",Приключения HD
-https://tinyurl.com/teh55yef/920/index.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478604
 #EXTINF:-1 tvg-id="insight-tv-hd" tvg-logo="https://epg.iptvx.one/picons/insight-tv-hd.png" group-title="Познавательные",Insight TV
 #EXTVLCOPT:http-user-agent=TiviMate
 https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://programma-peredach.com/img/ch/wide/terra-inkognita.webp" group-title="Познавательные",Terra Incognita
 http://stitch.teletarget.ru/vintera/terra/index.m3u8
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://raw.githubusercontent.com/UFOTVM/LOGO/refs/heads/main/TopDoc.jpg" group-title="Познавательные",Top DOC
+http://91.205.196.7:8000/play/a03g
 
 
 
@@ -533,6 +535,8 @@ https://stream1.cinerama.uz/1270/tracks-v1a1/mono.m3u8
 https://tinyurl.com/upwnsw7p/723/index.m3u8
 #EXTINF:-1 group-title="Детские",О!
 http://tv.ttk.mx:9092
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://raw.githubusercontent.com/UFOTVM/LOGO/refs/heads/main/Top_mult.JPG" group-title="Детские", Top Mult
+http://91.205.196.7:8000/play/a03f
 #EXTINF:-1 group-title="Детские",Nick Jr
 #EXTVLCOPT:http-user-agent=TiviMate
 http://91.205.196.7:8000/play/a01q
@@ -553,7 +557,7 @@ http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 https://tinyurl.com/teh55yef/15098/index.m3u8
 #EXTINF:-1 group-title="Детские",Da Vinci
 #EXTVLCOPT:http-user-agent=TiviMate
-https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478613
 #EXTINF:-1 group-title="Детские",Лапки LIVE
 https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Детские",English Club TV
@@ -618,7 +622,7 @@ http://livestream.siliconweb.com/live/kissfm/index.m3u8
 #EXTINF:-1 tvg-id="bridge-tv" tvg-logo="https://epg.iptvx.one/picons/bridge-tv.png" group-title="Музыкальные",Bridge
 https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
 #EXTINF:-1 tvg-id="bridge-hd" tvg-logo="https://epg.iptvx.one/picons/bridge-hd.png" group-title="Музыкальные",Bridge Deluxe HD
-https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
+http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-dance" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-dance.png" group-title="Музыкальные",Bridge TV Hits
 http://line.krishkaz.com:80/peterwanke/5F92DC/1478556
 #EXTINF:-1 tvg-id="muztv" tvg-logo="https://epg.iptvx.one/picons/muztv.png" group-title="Музыкальные",Муз ТВ HD

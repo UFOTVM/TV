@@ -38,7 +38,7 @@ http://31.131.141.195:8000/play/2010/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tnt.png" tvg-id="tnt" group-title="Основные", THT HD
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=E0R2kfCL_-Hcl58HPM1jgA&e=2072222110&scheme=https
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/16.png" tvg-id="tnt" group-title="Основные", THT
-http://176.118.197.101/THT/index.m3u8
+http://31.131.141.195:8000/play/2090/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/sts.png" tvg-id="sts" group-title="Основные", СТС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -143,7 +143,7 @@ http://tv.ttk.mx:9038
 http://line.krishkaz.com:80/peterwanke/5F92DC/295393
 #EXTINF:-1 tvg-id="drive" tvg-logo="https://epg.iptvx.one/picons/drive.png" group-title="Развлекательные",Драйв
 #EXTVLCOPT:http-user-agent=TiviMate
-http://185.46.16.239:8000/Drayv
+http://tv.ttk.mx:9039
 #EXTINF:-1 tvg-id="moto-drive" tvg-logo="https://epg.iptvx.one/picons/moto-drive.png" group-title="Развлекательные",Мото Драйв
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Диалоги о Рыбалке
@@ -217,7 +217,7 @@ http://s2.00x00.es/10507/index.m3u8?token=541452D7C056
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/m1global.png" tvg-id="m1global" group-title="Спорт", MMA-TV
 http://213.91.179.28:8000/play/a048
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/11092.png" tvg-id="boks-tv" group-title="Спорт",Бокс ТВ
-http://185.46.16.239:8000/Eurosport_1
+http://line.krishkaz.com:80/peterwanke/5F92DC/295395
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kxl-hd.png" tvg-id="kxl-hd" group-title="Спорт", KHL HD
 http://217.113.25.19:6333/play/a00e/index.m3u8
 #EXTINF:-1 tvg-id="kxl" tvg-logo="https://epg.iptvx.one/picons/kxl.png" group-title="Спорт",КХЛ ТВ
@@ -331,7 +331,7 @@ https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=1M
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://pic.rtbcdn.ru/video/2026-10-30/18/bf/18bfabdeaddf9b7659a87498cfb6fe27.jpg?width=500" group-title="Кино",Лучшие экшн фильмы
 https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=ADnCYz3rL2QghpebT16NfA&e=2094923977&scheme=https
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/shot-tv.png" tvg-id="shot-tv" group-title="Кино", Shot TV
-http://195.64.140.147:10062/62
+http://178.134.1.158:8081/shottv/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/vhs-ka.png" tvg-id="vhs-ka" group-title="Кино",VHS-ка
 https://tinyurl.com/upwnsw7p/5006/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="vhska-serial",VHS-ка Сериал HD
@@ -355,7 +355,7 @@ https://tinyurl.com/upwnsw7p/10060/index.m3u8
 #EXTINF:-1 group-title="Кино",Hollywood
 http://62.89.17.130:4451/play/a005/index.m3u8
 #EXTINF:-1 group-title="Кино",Еврокино
-http://91.205.196.7:8000/play/a02o
+http://178.134.1.158:8081/eurokino/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/kineko.png" tvg-id="kineko" group-title="Кино",Кинеко
 http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="lubimoe-kino" tvg-logo="https://epg.iptvx.one/picons/lubimoe-kino.png" group-title="Кино",Любимое кино
@@ -380,7 +380,7 @@ http://176.113.48.221:8986/71
 #EXTVLCOPT:http-user-agent=TiviMate
 http://217.113.25.19:6333/play/a01b/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv21m.png" tvg-id="tv21m" group-title="Кино",ТВ21
-http://tv.ttk.mx:9067
+http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 group-title="Кино",НСТ
 http://tv.ttk.mx:9057
 #EXTINF:-1 group-title="Кино",Plan B

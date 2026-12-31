@@ -2,7 +2,7 @@
 #EXTM3U url-tvg="http://epg.one/epg.xml.gz, https://iptvx.one/EPG_NOARCH"
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/pervy.png" tvg-id="pervy" group-title="Основные", Первый FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge01r.mediavitrina.ru/hls-livef6/1tv/index.m3u8?p=1794541013&np=1794541013&token=v2.PKeEG7ie_PMwfplFIohagHk-Lguzk-xbqcrXKY9W4j8.U_fls2zbHdzfThtlKc7VHz0SbKvguFHI2kidu_8x47g.1798710841.5f91622b4aac6840546ac33bf70a81f7
+https://edge03p.mediavitrina.ru/hls-livef6/1tv/index.m3u8?p=1794541013&np=1794541013&token=v2.t20xVM7hlZXCAJ5IUjzeQQAg-fvCTAs7H9BtcIesoQI.GawVU_vOwMkNAQDnsxbQwEsWjGSFnMEwPUll9_Of7Ss.1799305599.6e9954c099501cbde83b69e1694bf35c
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/pervy.png" tvg-id="pervy" group-title="Основные", Первый HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=S18LD_G9b2BgxLMuDWfQPQ&e=2072222109&scheme=https
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/1.png" tvg-id="pervy" group-title="Основные", Первый
@@ -32,7 +32,7 @@ https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/rentv.png" tvg-id="rentv" group-title="Основные", Рен ТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge02p.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?p=1793624945&np=1793624945&token=v2.NpxA-eW28ZbuJM-ImJx4dZ6NAbHNkWUmLQrKqmvYtec.8E0MqPVDUW0FWtpSjufYG2hcJDTndlTxu4GNejwDaM8.1798710948.8efdada0ceaed6daa0336619824bdf52
+https://edge01p.mediavitrina.ru/hls-livef5/ren-tv/index.m3u8?p=1793624945&np=1793624945&token=v2.kZ-D3QhDuA-UbGvlQK1PMJNghHrfkbsZRnHIK9wiSo0.hPawbTvUInTDSIOeNZwmMGUDe7u1CNhqfb8YR2I_SL0.1799305828.8ceb717c33a3aecff402968c2cebb40f
 #EXTINF:-1 tvg-id="rentv" tvg-logo="http://epg.propg.net/img/channel_icons/14.png" group-title="Основные", Рен ТВ
 http://31.131.141.195:8000/play/2010/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tnt.png" tvg-id="tnt" group-title="Основные", THT HD
@@ -42,7 +42,7 @@ http://31.131.141.195:8000/play/2090/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/sts.png" tvg-id="sts" group-title="Основные", СТС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge02d.mediavitrina.ru/hls-livef5/ctc/index.m3u8?p=1793624946&np=1793624946&token=v2.4vrIJOPv9gJajYv_FYVhpCoYQloc8b-LaX-q-22DFQE.iNVvwvgXhMLTHOIj7cfZzFB8kxGNwyagzrFgzdrwejg.1798711037.45ed01932e9ccc3c67fa8135f9969b07
+https://edge06r.mediavitrina.ru/hls-livef6/ctc/index.m3u8?p=1794541010&np=1794541010&token=v2.hnM1v9yyJo5bHNPqbtFZaf9U8maeZWcYKBtNIWG5ZEQ.c_tATb3twOgwnE-vcNJaIfl5b8TY2Cmy-wdM63MuqpA.1799305945.f01aae5f8b0042769d85d9a183b21f69
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/12.png" tvg-id="sts" group-title="Основные", СТС
 http://31.131.141.195:8000/play/2030/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/tv3-ru.png" tvg-id="tv3-ru" group-title="Основные",ТВ3 HD
@@ -60,14 +60,14 @@ https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=yg
 https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/domashny.png" tvg-id="domashny" group-title="Основные",Домашний HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge08r.mediavitrina.ru/hls-livef6/ctc-dom/index.m3u8?p=1794541011&np=1794541011&token=v2._L8sSsMGv3XUba68E8V7lEVruxEFYt8IisUPsll1EK0.p9oe1fDKglvX67hOm0GMQc0AihhZTnWXJbneCdKFtso.1798711090.686971c8980e3fddb5f5d5ed87fca998
+https://edge02r.mediavitrina.ru/hls-livef5/ctc-dom/index.m3u8?p=1793624948&np=1793624948&token=v2.96NPlYfbrXxEuT7cBimhVmZ5N6s0H3Cm2zFyYQuz1hs.l2C_FseW_yJOOjFVYluGHWJkqew8JuJZx5XKdvdqg-4.1799306022.f9f995eb3d9def1374a7b29a5b5938bd
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/domashny.png" tvg-id="domashny" group-title="Основные",Домашний
 http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/yu.png" tvg-id="yu" group-title="Основные",Ю
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=x45t0M4xuuiCNqRQBW70Jg&e=2069285051&scheme=https
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/10.png" tvg-id="tvcentr" group-title="Основные",  ТВЦ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge02p.mediavitrina.ru/hls-livef5/tvc/index.m3u8?p=1793624946&np=1793624946&token=v2.VVGW_foFwniqSE0t2-c68uGrJ0Pa8oSWyHgnTBE1gxI.a1-Ql1_1SPqdiJjkjaxJ-wwEgi_HIuDQnaLfCZxKrYY.1798711153.330d1bdc02159049842712eb061f1939
+https://edge02p.mediavitrina.ru/hls-livef6/tvc/index.m3u8?p=1794541013&np=1794541013&token=v2.fAZUvQXxkcHFYNXRJ0pIlCupL_8qqtSSiIvVuOoQfBs.pFur4thNJwmGaEYEeW0Y5VGMAYEWitdYCRMMu6l0mNU.1799306109.c633d472047b5ceefa0c6e84ee53d646
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/10.png" tvg-id="tvcentr" group-title="Основные",  ТВЦ
 http://31.131.141.195:8000/play/1100/index.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="Основные",Россия K
@@ -76,7 +76,7 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 http://31.131.141.195:8000/play/1050/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/piaty-int.png" tvg-id="5kanal-ru" group-title="Основные",Пятый канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://edge01d.mediavitrina.ru/hls-livef8/5tv/index.m3u8?p=1797235528&np=1797235528&token=v2.xVIwAfEqmp9sZsTA4g6yUV4-V4QO_EeEWTKC43auu8I.KWOpxWf108gC63HzU4nwsKkkabrcwcKET6NgE8tZv0w.1798711209.5aea80f8615094882a2f146eb2814675
+https://edge08d.mediavitrina.ru/hls-livef7/5tv/index.m3u8?p=1796786764&np=1796786764&token=v2.oak8dBuPXy5-G6mpEs8umzKcgd9VsYbu2KCDdh5OZGA.D4M_pplz5adrLigNzfz9Dr9ZMVYoLkhDPAodsSCT41Q.1799306174.c26322ff9bfb7312a8f149d45c22461e
 #EXTINF:-1 group-title="Основные",8 канал
 https://flussonic.mkpnet.ru/tv-a308d006109b1c1f/video.m3u8
 #EXTINF:-1 tvg-logo="http://epg.propg.net/img/channel_icons/906.png" group-title="Основные",ОТР
@@ -949,82 +949,6 @@ https://tinyurl.com/upwnsw7p/11003/index.m3u8
 
 
 
-
-#EXTINF:-1 tvg-id="AntennaKadrBoevik.ru" tvg-name="КАДР Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="КАДР | ANTENNA",КАДР Боевик
-https://live.antenna-tv.com/kadr-boevik/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrDetektiv.ru" tvg-name="КАДР Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="КАДР | ANTENNA",КАДР Детектив
-https://live.antenna-tv.com/kadr-detektiv/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrHity.ru" tvg-name="КАДР Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="КАДР | ANTENNA",КАДР Хиты
-https://live.antenna-tv.com/kadr-hity/index.m3u8
-
-#EXTINF:-1 tvg-id="AntennaKadrMir.ru" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="КАДР | ANTENNA",КАДР Мир
-https://live.antenna-tv.com/kadr-mir/index.m3u8
-
-#EXTINF:-1 tvg-id="AntennaKadrNauka.ru" tvg-name="КАДР Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="КАДР | ANTENNA",КАДР Наука
-https://live.antenna-tv.com/kadr-nauka/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrNovinki.ru" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="КАДР | ANTENNA",КАДР Новинки
-https://live.antenna-tv.com/kadr-novinki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrRodnoe.ru" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="КАДР | ANTENNA",КАДР Родное
-https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrSovetskoe.ru" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="КАДР | ANTENNA",КАДР Советское
-https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrTriller.ru" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="КАДР | ANTENNA",КАДР Триллер
-https://live.antenna-tv.com/kadr-triller/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="КАДР | ANTENNA",КАДР Ужасы
-https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrVoennoe.ru" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="КАДР | ANTENNA",КАДР Военное
-https://live.antenna-tv.com/kadr-voennoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKino.ru" tvg-name="КАДР Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="КАДР | ANTENNA",КАДР Кино
-https://live.antenna-tv.com/kadr-kino/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKomediya.ru" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="КАДР | ANTENNA",КАДР Комедия
-https://live.antenna-tv.com/kadr-komediya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMelodrama.ru" tvg-name="КАДР Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="КАДР | ANTENNA",КАДР Мелодрама
-https://live.antenna-tv.com/kadr-melodrama/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrFantastika.ru" tvg-name="КАДР Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="КАДР | ANTENNA",КАДР Фантастика
-https://live.antenna-tv.com/kadr-fantastika/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrPriklyucheniya.ru" tvg-name="КАДР Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="КАДР | ANTENNA",КАДР Приключения
-https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrArthaus.ru" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="КАДР | ANTENNA",КАДР Артхаус
-https://live.antenna-tv.com/kadr-arthaus/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKult.ru" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="КАДР | ANTENNA",КАДР Культ
-https://live.antenna-tv.com/kadr-kult/index.m3u8
-
-#EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="КАДР | ANTENNA",ANTENNA Новинки
-https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="КАДР | ANTENNA",ANTENNA Фэнтези
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKomediiBoeviki.ru" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="КАДР | ANTENNA",ANTENNA Комедийные боевики
-https://live.antenna-tv.com/komedii-boeviki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSuperheroes.ru" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="КАДР | ANTENNA",ANTENNA Супергерои
-https://live.antenna-tv.com/supergeroi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSpace.ru" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="КАДР | ANTENNA",ANTENNA Космос и будущее
-https://live.antenna-tv.com/kosmos/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAdventure.ru" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="КАДР | ANTENNA",ANTENNA Приключения
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaTopRated.ru" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="КАДР | ANTENNA",ANTENNA Высокий рейтинг
-https://live.antenna-tv.com/top-rating/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRussianCinema.ru" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="КАДР | ANTENNA",ANTENNA Российское кино
-https://live.antenna-tv.com/rossiyskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRusskieKomedii.ru" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="КАДР | ANTENNA",ANTENNA Российские комедии
-https://live.antenna-tv.com/russkie-komedii/index.m3u8
-
-#EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="КАДР | ANTENNA",КАДР Аниме
-https://live.antenna-tv.com/kadr-anime/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAnime.ru" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="КАДР | ANTENNA",ANTENNA Аниме
-https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrSemya.ru" tvg-name="КАДР Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="КАДР | ANTENNA",КАДР Семья
-https://live.antenna-tv.com/kadr-semya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrDok.ru" tvg-name="КАДР Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="КАДР | ANTENNA",КАДР Док
-https://live.antenna-tv.com/kadr-dok/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrIstoriya.ru" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="КАДР | ANTENNA",КАДР История
-https://live.antenna-tv.com/kadr-istoriya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrPriroda.ru" tvg-name="КАДР Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="КАДР | ANTENNA",КАДР Природа
-https://live.antenna-tv.com/kadr-priroda/index.m3u8
-
-#EXTINF:-1 tvg-id="AntennaKadrMalyshi.ru" tvg-name="КАДР Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="КАДР | ANTENNA",КАДР Малыши
-https://live.antenna-tv.com/kadr-malyshi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMult.ru" tvg-name="КАДР Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="КАДР | ANTENNA",КАДР Мульт
-https://live.antenna-tv.com/kadr-mult/index.m3u8
 
 
 
